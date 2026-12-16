@@ -1,0 +1,35 @@
+!Build/
+.last_cover_stats
+/META.yml
+/META.json
+/MYMETA.*
+*.o
+*.pm.tdy
+*.bs
+
+# Devel::Cover
+cover_db/
+
+# Devel::NYTProf
+nytprof.out
+
+# ExtUtils::MakeMaker
+/blib/
+/_eumm/
+/*.gz
+/Makefile
+/Makefile.old
+/MANIFEST.bak
+/pm_to_blib
+/*.zip
+/*.tar.gz
+extras/*.jpeg
+extras/*.jpg
+extras/*.pdf
+extras/*.png
+extras/*.svg
+extras/*.txt
+extras/*.webp
+extras/*.xml
+/*.sigstore.json
+

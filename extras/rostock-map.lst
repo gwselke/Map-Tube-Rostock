@@ -1,0 +1,196 @@
+;Rostock area S-Bahn and Tram:hro
+#
+# S-Bahn
+:S1:#01998A
+Warnemünde
+Warnemünde Werft
+Lichtenhagen
+Lütten Klein
+Evershagen
+Marienehe
+Bramow
+Holbeinplatz
+Parkstraße
+Rostock Hbf
+:S2:#A60F80
+Güstrow
+Lüssow (Meckl)
+Mistorf
+Schwaan
+Huckstorf
+Pölchow
+Papendorf
+Rostock Hbf
+:S3:#AE5835
+Güstrow
+Priemerburg
+Plaaz
+Subzin-Liessow
+Lage (Meckl)
+Kronskamp
+Scharstorf
+Kavelstorf
+Rostock Hbf
+# Tram
+:1:#781C81
+Mecklenburger Allee
+Elmenhorster Weg
+Eutiner Straße
+Rügener Straße
+Turkuer Straße
+Warnowallee
+Lütten Klein Zentrum
+Sankt Petersburger Straße
+Helsinkier Straße
+Fischerdorf
+Thomas-Morus-Straße
+Ehm-Welk-Straße
+Bertolt-Brecht-Straße
+Evershagen Süd
+Marienehe
+Rahnstädter Weg
+Reutershagen
+Kunsthalle
+Heinrich-Schütz-Straße
+Holbeinplatz
+Maßmannstraße
+Kabutzenhof
+Volkstheater
+Doberaner Platz
+Kröpeliner Tor
+Lange Straße
+Neuer Markt
+Steintor IHK
+Gerberbruch
+Stadthafen
+Petridamm
+Dierkower Damm
+Dierkower Kreuz
+Martin-Niemöller-Straße
+Hölderlinweg
+Friedensforum
+Graf-Stauffenberg-Straße
+Hafenallee
+:2:#EF7B00
+Reutershagen
+Kunsthalle
+Heinrich-Schütz-Straße
+Holbeinplatz
+Maßmannstraße
+Kabutzenhof
+Volkstheater
+Doberaner Platz
+Schröderplatz
+Goetheplatz
+Stadthalle
+Rostock Hbf
+Rosa-Luxemburg-Straße
+Paulstraße
+Steintor IHK
+Gerberbruch
+Stadthafen
+Petridamm
+Dierkower Damm
+Dierkower Kreuz
+Hinrichsdorfer Straße
+Kurt-Schumacher-Ring
+:3:#880600
+Platz der Jugend
+Parkstraße
+Saarplatz
+Doberaner Platz
+Schröderplatz
+Goetheplatz
+Stadthalle
+Rostock Hbf
+Rosa-Luxemburg-Straße
+Paulstraße
+Steintor IHK
+Gerberbruch
+Stadthafen
+Petridamm
+Dierkower Damm
+Dierkower Kreuz
+Lorenzstraße
+Dierkow Zentrum
+Dierkower Allee
+:4:#D24E97
+Campus Südstadt
+Klinikum Süd
+Robert-Koch-Straße
+Südstadt-Center
+Erich-Schlesinger-Straße
+Goetheplatz
+Schröderplatz
+Kröpeliner Tor
+Lange Straße
+Neuer Markt
+Steintor IHK
+Gerberbruch
+Stadthafen
+Petridamm
+Dierkower Damm
+Dierkower Kreuz
+Lorenzstraße
+Dierkow Zentrum
+Dierkower Allee
+:5:#E2050F
+Mecklenburger Allee
+Elmenhorster Weg
+Eutiner Straße
+Rügener Straße
+Turkuer Straße
+Warnowallee
+Lütten Klein Zentrum
+Sankt Petersburger Straße
+Helsinkier Straße
+Fischerdorf
+Thomas-Morus-Straße
+Ehm-Welk-Straße
+Bertolt-Brecht-Straße
+Evershagen Süd
+Marienehe
+Rahnstädter Weg
+Reutershagen
+Kunsthalle
+Heinrich-Schütz-Straße
+Holbeinplatz
+Maßmannstraße
+Kabutzenhof
+Volkstheater
+Doberaner Platz
+Kröpeliner Tor
+Lange Straße
+Neuer Markt
+Steintor IHK
+Paulstraße
+Rosa-Luxemburg-Straße
+Rostock Hbf
+Stadthalle
+Erich-Schlesinger-Straße
+Südstadt-Center
+Majakowskistraße
+Lomonossowstraße
+Charles-Darwin-Ring
+Südblick
+:6:#FBBA03
+Zoo
+Dr.-Lorenz-Weg
+Thierfelder Straße
+Platz der Jugend
+Parkstraße
+Saarplatz
+Doberaner Platz
+Kröpeliner Tor
+Lange Straße
+Neuer Markt
+Steintor IHK
+Paulstraße
+Rosa-Luxemburg-Straße
+Rostock Hbf
+Stadthalle
+Erich-Schlesinger-Straße
+Südstadt-Center
+Robert-Koch-Straße
+Klinikum Süd
+Campus Südstadt
