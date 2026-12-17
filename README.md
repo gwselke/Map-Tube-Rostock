@@ -1,7 +1,7 @@
 A Map::Tube implementation for the Rostock area S-Bahn and trams.
 
 This module allows to find the shortest route between any two given S-Bahn
-and/or tram. No underground lines proper exist in the area.
+and/or tram stations. No underground lines proper exist in the area.
 
 All interesting methods are provided by the role L<Map::Tube>.
 
